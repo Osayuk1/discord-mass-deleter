@@ -1,0 +1,12 @@
+# Logs & local secrets
+*.json
+*.jsonl
+*.log
+.env
+token.txt
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
